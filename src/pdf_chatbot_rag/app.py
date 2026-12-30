@@ -1,9 +1,9 @@
 import streamlit as st
-from .loader_processor import process_all_pdfs,chunk_pdfs
-from .embeddings import EmbeddingManager
-from .vector_store import VectorStore
-from .rag_retriever import RAGRetriever
-from .rag_pipeline import rag_advanced
+from pdf_chatbot_rag.loader_processor import process_all_pdfs,chunk_pdfs
+from pdf_chatbot_rag.embeddings import EmbeddingManager
+from pdf_chatbot_rag.vector_store import VectorStore
+from pdf_chatbot_rag.rag_retriever import RAGRetriever
+from pdf_chatbot_rag.rag_pipeline import rag_advanced
 from langchain_groq import ChatGroq
 from dotenv import load_dotenv
 load_dotenv()
