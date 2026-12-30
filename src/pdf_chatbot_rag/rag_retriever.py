@@ -1,5 +1,5 @@
-from .vector_store import VectorStore
-from .embeddings import EmbeddingManager
+from pdf_chatbot_rag.vector_store import VectorStore
+from pdf_chatbot_rag.embeddings import EmbeddingManager
 from typing import Any,Tuple,Dict,List
 
 
